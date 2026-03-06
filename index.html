@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Велика війна 1914-1918 | Енциклопедія</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --paper: #fcf9f2;
+            --blood-red: #8b0000;
+            --sepia: #704214;
+        }
+
+        body { 
+            background-color: var(--paper); 
+            font-family: 'Georgia', serif; 
+            color: #2c2c2c;
+            line-height: 1.8;
+            scroll-behavior: smooth;
+        }
+
+        .hero { 
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('bg.jpg'); 
+            background-size: cover; 
+            background-position: center top; 
+            background-attachment: fixed;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white; 
+            text-align: center;
+        }
+
+        .hero h1 { font-size: 6rem; font-weight: bold; text-transform: uppercase; letter-spacing: 7px; text-shadow: 2px 2px 15px rgba(0,0,0,0.7); }
+        .hero p { font-size: 2rem; font-style: italic; opacity: 0.9; }
+
+        section { padding: 100px 0; border-bottom: 1px solid #ddd; }
+        .section-title { font-size: 4rem; color: var(--sepia); margin-bottom: 50px; text-align: center; font-weight: bold; }
+        
+        p { font-size: 1.5rem; margin-bottom: 25px; }
+        
+        .archive-photo {
+            width: 100%;
+            height: auto;
+            border: 8px solid white;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+            transition: 0.3s;
+        }
+
+        .navbar { background: rgba(0,0,0,0.9) !important; padding: 1rem 0; }
+        .nav-link { font-size: 1.3rem; color: white !important; margin: 0 15px; }
+
+        .number-box { background: rgba(139, 0, 0, 0.1); padding: 30px; border-radius: 10px; text-align: center; }
+        .number-box h1 { font-size: 5rem; color: var(--blood-red); font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="#">ВЕЛИКА ВІЙНА</a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">Огляд</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#timeline">Хронологія</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tech">Технології</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#consequences">Наслідки</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1 class="display-1 fw-bold">ПЕРША СВІТОВА</h1>
+            <p>1914 – 1918. Трагедія, що змінила хід цивілізації.</p>
+        </div>
+    </header>
+
+    <section id="about" class="container">
+        <h2 class="section-title">Велика війна: Як це було</h2>
+        <div class="row align-items-center g-5 mb-5">
+            <div class="col-lg-6">
+                <img src="battle_color.jpg" class="archive-photo rounded" alt="Кольорова картина">
+            </div>
+            <div class="col-lg-6">
+                <p>28 липня 1914 року розпочався конфлікт, який назавжди змінив людство. Це була перша масштабна окопна війна, де індустріальні потужності держав працювали на знищення противника.</p>
+                <p><strong>Головні гравці:</strong> Антанта (Велика Британія, Франція, Росія) проти Четверного союзу (Німеччина, Австро-Угорщина, Османська імперія).</p>
+            </div>
+        </div>
+        <div class="row align-items-center g-5 mt-5">
+            <div class="col-lg-6 order-2 order-lg-1">
+                <p>Мілітаризм, гонка озброєнь та боротьба за колонії призвели до неминучого зіткнення. Мільйони солдатів були мобілізовані та відправлені на фронти, які простягалися на тисячі кілометрів.</p>
+            </div>
+            <div class="col-lg-6 order-1 order-lg-2">
+                <img src="infantry.jpg" class="archive-photo rounded" alt="Наступ піхоти">
+            </div>
+        </div>
+    </section>
+
+    <section id="timeline" style="background-color: #f0f0f0;">
+        <div class="container">
+            <h2 class="section-title">Ключові етапи війни</h2>
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <img src="trench.jpg" class="archive-photo rounded" alt="Окопна війна">
+                </div>
+                <div class="col-lg-6">
+                    <p><strong>1914: Початок.</strong> Крах німецького плану "бліцкригу" після битви на Марні. Війна стає позиційною.</p>
+                    <p><strong>1916: Рік виснаження.</strong> Найкривавіші битви — Верденська м'ясорубка та битва на Соммі.</p>
+                    <p><strong>1917: Переломний момент.</strong> Вступ США у війну та вихід Росії через революційні події.</p>
+                    <p><strong>1918: Фінал.</strong> Останній наступ Німеччини зазнав краху. 11 листопада підписано Комп'єнське перемир'я.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tech" class="container">
+        <h2 class="section-title">Технології смерті</h2>
+        <div class="row g-4 text-center">
+            <div class="col-md-4">
+                <img src="tank_mark.jpg" class="archive-photo rounded mb-3" alt="Mark I">
+                <h4>Mark I</h4>
+                <p class="small text-muted">Перші британські танки, що долали колючий дріт.</p>
+            </div>
+            <div class="col-md-4">
+                <img src="tank_a7v.jpg" class="archive-photo rounded mb-3" alt="A7V">
+                <h4>Німецький A7V</h4>
+                <p class="small text-muted">Важкий танк Німеччини, що з'явився наприкінці війни.</p>
+            </div>
+            <div class="col-md-4">
+                <img src="village_tanks.jpg" class="archive-photo rounded mb-3" alt="Літаки">
+                <h4>Літаки</h4>
+                <p class="small text-muted">Використання авіації для розвідки та перших повітряних боїв.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="consequences" class="bg-dark text-white">
+        <div class="container py-5">
+            <h2 class="section-title text-white">Підсумки та Наслідки</h2>
+            
+            <div class="row text-center mb-5 g-4">
+                <div class="col-md-3">
+                    <div class="number-box">
+                        <h1>4</h1>
+                        <p>Імперії розпалися</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="number-box">
+                        <h1>20M</h1>
+                        <p>Загиблих</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="number-box">
+                        <h1>1919</h1>
+                        <p>Версальський мир</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="number-box">
+                        <h1>9</h1>
+                        <p>Нових держав</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-5 text-center px-lg-5">
+                <p class="lead">Війна завершилася 11 листопада 1918 року. Вона змінила карту світу, призвела до створення Ліги Націй та докорінно переглянула міжнародні відносини. Цей конфлікт став уроком, який людство пам'ятає донині.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-5 text-center bg-black text-white-50">
+        <p>© 2026 Історичний проект "Перша світова"</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
